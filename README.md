@@ -30,6 +30,8 @@ rug-pull tool mutation ([CVE-2025-54136](https://nvd.nist.gov/vuln/detail/CVE-20
   through, with inspection on or off.
 - **`mcpx scan`** checks the MCP servers already set up in Claude Desktop, Claude Code,
   Cursor, VS Code and others for tool poisoning, and can write SARIF for GitHub code scanning.
+- **Size limits.** Caps on reply size, SSE event size and tools per server, so one
+  misbehaving server can't flood the gateway.
 - **Hardened releases.** Release archives get an SPDX SBOM, a keyless cosign signature on
   the checksums and a build provenance attestation.
 
@@ -62,4 +64,4 @@ Skills for software engineering and product work.
 
 ### 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/rohitgollarahalli/) · [rohit.gs28@gmail.com](mailto:rohit.gs28@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rohitgollarahalli/) · [rohit.gollarahalli@gmail.com](mailto:rohit.gollarahalli@gmail.com)
