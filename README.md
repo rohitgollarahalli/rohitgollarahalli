@@ -28,7 +28,6 @@ ecosystem.
 
 ### [mcpx](https://github.com/rohitgollarahalli/mcpx)
 
-[![Stars](https://img.shields.io/github/stars/rohitgollarahalli/mcpx?style=flat-square&label=stars)](https://github.com/rohitgollarahalli/mcpx/stargazers)
 [![Release](https://img.shields.io/github/v/release/rohitgollarahalli/mcpx?sort=semver&style=flat-square)](https://github.com/rohitgollarahalli/mcpx/releases/latest)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
@@ -56,14 +55,13 @@ mcpx scan
 
 ### [Lisa](https://github.com/rohitgollarahalli/lisa)
 
-[![Stars](https://img.shields.io/github/stars/rohitgollarahalli/lisa?style=flat-square&label=stars)](https://github.com/rohitgollarahalli/lisa/stargazers)
 [![Release](https://img.shields.io/github/v/release/rohitgollarahalli/lisa?sort=semver&style=flat-square)](https://github.com/rohitgollarahalli/lisa/releases/latest)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **A private, offline chatbot that helps you assess your mental health.**
 It can use a local LLM through Ollama, and nothing leaves your computer.
 
-- **Standard screening.** Runs PHQ-9 and GAD-7, the short questionnaires doctors use for
+- **Standard screening.** Runs PHQ‑9 and GAD‑7, the short questionnaires doctors use for
   depression and anxiety, and gives a score with plain-language next steps.
 - **Safety first.** Every message goes through a crisis-language screen that shows
   helplines for your country.
