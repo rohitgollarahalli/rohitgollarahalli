@@ -16,19 +16,44 @@ the **Model Context Protocol (MCP)** ecosystem.
 
 ### 🔭 What I'm building
 
-**[mcpx](https://github.com/rohitgollarahalli/mcpx)** — a lightweight **MCP security gateway** in Go.
-Auth (incl. OAuth 2.1), rate limiting, tool-level access control, audit logging, and
-tool-integrity pinning that defends against rug-pull tool mutation
-([CVE-2025-54136](https://nvd.nist.gov/vuln/detail/CVE-2025-54136)) — all in a single
-~10 MB binary with one YAML config. No Kubernetes, no Docker Desktop required.
+#### [mcpx](https://github.com/rohitgollarahalli/mcpx)
 
-**[querywise](https://github.com/rohitgollarahalli/querywise)** — an **AI-powered terminal
-database client** in Rust. Ask in plain English, get SQL back; failed queries
-self-heal and retry. Postgres / MySQL / SQLite, and it runs fully offline with Ollama.
+[![Stars](https://img.shields.io/github/stars/rohitgollarahalli/mcpx?style=social)](https://github.com/rohitgollarahalli/mcpx)
+[![Release](https://img.shields.io/github/v/release/rohitgollarahalli/mcpx?sort=semver)](https://github.com/rohitgollarahalli/mcpx/releases/latest)
 
-**[claude-skills](https://github.com/rohitgollarahalli/claude-skills)** — a curated set of
-reusable **Agent Skills** for software engineering and product work, installable as a
-Claude Code plugin marketplace, with CI that validates every skill.
+A lightweight **MCP security gateway and scanner** in Go. One binary, one YAML file, no
+Kubernetes. It sits in front of your MCP servers and adds auth (including OAuth 2.1), rate
+limiting, tool-level policy, audit logging, and tool-integrity pinning that defends against
+rug-pull tool mutation ([CVE-2025-54136](https://nvd.nist.gov/vuln/detail/CVE-2025-54136)).
+
+- **Policy fails closed.** If a request can't be read, it is rejected rather than waved
+  through, with inspection on or off.
+- **`mcpx scan`** checks the MCP servers already set up in Claude Desktop, Claude Code,
+  Cursor, VS Code and others for tool poisoning, and can write SARIF for GitHub code scanning.
+- **Hardened releases.** Release archives get an SPDX SBOM, a keyless cosign signature on
+  the checksums and a build provenance attestation.
+
+Try it: `curl -fsSL https://raw.githubusercontent.com/rohitgollarahalli/mcpx/main/install.sh | sh && mcpx scan`
+
+#### [Lisa](https://github.com/rohitgollarahalli/lisa)
+
+[![Stars](https://img.shields.io/github/stars/rohitgollarahalli/lisa?style=social)](https://github.com/rohitgollarahalli/lisa)
+[![Release](https://img.shields.io/github/v/release/rohitgollarahalli/lisa?sort=semver)](https://github.com/rohitgollarahalli/lisa/releases/latest)
+
+A **private, offline chatbot that helps you assess your mental health**, in Python. It
+runs the short questionnaires doctors use for depression and anxiety (PHQ-9 and GAD-7) and
+gives you a score with plain-language next steps. Every message goes through a
+crisis-language safety screen that shows helplines for your country. Results can be kept in
+an encrypted local history, and `lisa report` turns them into a printable summary to take
+to a doctor. It can use a local LLM through Ollama, and nothing leaves your computer.
+Lisa is a screening aid, not a diagnosis.
+
+Try it: `git clone https://github.com/rohitgollarahalli/lisa.git && cd lisa && pip install . && lisa chat`
+
+**Also:** [querywise](https://github.com/rohitgollarahalli/querywise), an AI-powered terminal
+database client in Rust that runs fully offline with Ollama, and
+[claude-skills](https://github.com/rohitgollarahalli/claude-skills), a curated set of Agent
+Skills for software engineering and product work.
 
 ### 🌱 Open source
 
