@@ -1,67 +1,106 @@
-# Rohit Gollarahalli
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Rohit Gollarahalli. Senior Software Engineer & Tech Lead, Toronto, Canada." src="assets/banner-light.svg" width="100%">
+</picture>
 
-**Senior Software Engineer & Tech Lead · Toronto, Canada**
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohitgollarahalli/">LinkedIn</a> ·
+  <a href="https://x.com/sedZeplinn">X</a> ·
+  <a href="mailto:rohit.gollarahalli@gmail.com">rohit.gollarahalli@gmail.com</a>
+</p>
 
-I build small, sharp developer tools — single binaries over clusters, clear docs
-over clever code, and things you can actually run in five minutes. Currently
-working across **Go, Rust, and Python**, with a focus on security and tooling for
-the **Model Context Protocol (MCP)** ecosystem.
+I build small, sharp developer tools: single binaries over clusters, clear docs over
+clever code, and things you can actually run in five minutes. I work across **Go, Rust
+and Python**, with a focus on security and tooling for the **Model Context Protocol (MCP)**
+ecosystem.
 
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
----
+## Featured projects
 
-### 🔭 What I'm building
+<table>
+<tr>
+<td width="50%" valign="top">
 
-#### [mcpx](https://github.com/rohitgollarahalli/mcpx)
+### [mcpx](https://github.com/rohitgollarahalli/mcpx)
 
-[![Stars](https://img.shields.io/github/stars/rohitgollarahalli/mcpx?style=social)](https://github.com/rohitgollarahalli/mcpx)
-[![Release](https://img.shields.io/github/v/release/rohitgollarahalli/mcpx?sort=semver)](https://github.com/rohitgollarahalli/mcpx/releases/latest)
+[![Release](https://img.shields.io/github/v/release/rohitgollarahalli/mcpx?sort=semver&style=flat-square)](https://github.com/rohitgollarahalli/mcpx/releases/latest)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
-A lightweight **MCP security gateway and scanner** in Go. One binary, one YAML file, no
-Kubernetes. It sits in front of your MCP servers and adds auth (including OAuth 2.1), rate
-limiting, tool-level policy, audit logging, and tool-integrity pinning that defends against
-rug-pull tool mutation ([CVE-2025-54136](https://nvd.nist.gov/vuln/detail/CVE-2025-54136)).
+**A lightweight MCP security gateway and scanner. One binary, one YAML file, no Kubernetes.**
+It sits in front of your MCP servers and adds auth (including OAuth 2.1), rate limiting,
+tool-level policy, audit logging, size limits and tool-integrity pinning against rug-pull
+tool mutation ([CVE-2025-54136](https://nvd.nist.gov/vuln/detail/CVE-2025-54136)).
 
-- **Policy fails closed.** If a request can't be read, it is rejected rather than waved
-  through, with inspection on or off.
+- **Policy fails closed.** A request it can't read is rejected, with inspection on or off.
 - **`mcpx scan`** checks the MCP servers already set up in Claude Desktop, Claude Code,
   Cursor, VS Code and others for tool poisoning, and can write SARIF for GitHub code scanning.
-- **Size limits.** Caps on reply size, SSE event size and tools per server, so one
-  misbehaving server can't flood the gateway.
-- **Hardened releases.** Release archives get an SPDX SBOM, a keyless cosign signature on
-  the checksums and a build provenance attestation.
+- **Hardened releases.** SPDX SBOM, keyless cosign signature on the checksums, and a build
+  provenance attestation.
 
-Try it: `curl -fsSL https://raw.githubusercontent.com/rohitgollarahalli/mcpx/main/install.sh | sh && mcpx scan`
+**Try it**
 
-#### [Lisa](https://github.com/rohitgollarahalli/lisa)
+```sh
+curl -fsSL https://raw.githubusercontent.com/\
+rohitgollarahalli/mcpx/main/install.sh | sh
+mcpx scan
+```
 
-[![Stars](https://img.shields.io/github/stars/rohitgollarahalli/lisa?style=social)](https://github.com/rohitgollarahalli/lisa)
-[![Release](https://img.shields.io/github/v/release/rohitgollarahalli/lisa?sort=semver)](https://github.com/rohitgollarahalli/lisa/releases/latest)
+</td>
+<td width="50%" valign="top">
 
-A **private, offline chatbot that helps you assess your mental health**, in Python. It
-runs the short questionnaires doctors use for depression and anxiety (PHQ-9 and GAD-7) and
-gives you a score with plain-language next steps. Every message goes through a
-crisis-language safety screen that shows helplines for your country. Results can be kept in
-an encrypted local history, and `lisa report` turns them into a printable summary to take
-to a doctor. It can use a local LLM through Ollama, and nothing leaves your computer.
-Lisa is a screening aid, not a diagnosis.
+### [Lisa](https://github.com/rohitgollarahalli/lisa)
 
-Try it: `git clone https://github.com/rohitgollarahalli/lisa.git && cd lisa && pip install . && lisa chat`
+[![Release](https://img.shields.io/github/v/release/rohitgollarahalli/lisa?sort=semver&style=flat-square)](https://github.com/rohitgollarahalli/lisa/releases/latest)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**A private, offline chatbot that helps you assess your mental health.**
+It can use a local LLM through Ollama, and nothing leaves your computer.
+
+- **Standard screening.** Runs PHQ‑9 and GAD‑7, the short questionnaires doctors use for
+  depression and anxiety, and gives a score with plain-language next steps.
+- **Safety first.** Every message goes through a crisis-language screen that shows
+  helplines for your country.
+- **Yours to keep.** Results can go in an encrypted local history, and `lisa report` turns
+  them into a printable summary to take to a doctor.
+
+*Lisa is a screening aid, not a diagnosis.*
+
+**Try it**
+
+```sh
+git clone https://github.com/\
+rohitgollarahalli/lisa.git
+cd lisa && pip install . && lisa chat
+```
+
+</td>
+</tr>
+</table>
 
 **Also:** [querywise](https://github.com/rohitgollarahalli/querywise), an AI-powered terminal
 database client in Rust that runs fully offline with Ollama, and
 [claude-skills](https://github.com/rohitgollarahalli/claude-skills), a curated set of Agent
 Skills for software engineering and product work.
 
-### 🌱 Open source
+## Open source contributions
 
-- **[cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)** — security scanner for AI agent skills. Made SARIF output emit scan-root-relative artifact URIs ([#118](https://github.com/cisco-ai-defense/skill-scanner/pull/118)), taught the recursive scanner to discover symlinked skill directories ([#128](https://github.com/cisco-ai-defense/skill-scanner/pull/128)), and fixed a never-converging dataflow fixpoint that hung behavioral scans on large files — ~40× faster, with truncated analysis surfaced instead of silently passing ([#130](https://github.com/cisco-ai-defense/skill-scanner/pull/130)).
-- **[stylelint/stylelint #8468](https://github.com/stylelint/stylelint/pull/8468)** — fixed `custom-property-pattern` false negatives for `@property` preludes.
+**[cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)**, a security scanner for AI agent skills
 
-### 📫 Reach me
+- Made SARIF output emit scan-root-relative artifact URIs ([#118](https://github.com/cisco-ai-defense/skill-scanner/pull/118))
+- Taught the recursive scanner to discover symlinked skill directories ([#128](https://github.com/cisco-ai-defense/skill-scanner/pull/128))
+- Fixed a never-converging dataflow fixpoint that hung behavioral scans on large files: ~40× faster, with truncated analysis surfaced instead of silently passing ([#130](https://github.com/cisco-ai-defense/skill-scanner/pull/130))
 
-[LinkedIn](https://www.linkedin.com/in/rohitgollarahalli/) · [rohit.gollarahalli@gmail.com](mailto:rohit.gollarahalli@gmail.com)
+**[stylelint/stylelint](https://github.com/stylelint/stylelint)**, the CSS linter
+
+- Fixed `custom-property-pattern` false negatives for `@property` preludes ([#8468](https://github.com/stylelint/stylelint/pull/8468))
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/rohitgollarahalli/) ·
+[X](https://x.com/sedZeplinn) ·
+[rohit.gollarahalli@gmail.com](mailto:rohit.gollarahalli@gmail.com)
