@@ -19,12 +19,12 @@ the **Model Context Protocol (MCP)** ecosystem.
 
 - **[mcpx](https://github.com/rohitgollarahalli/mcpx)**: a lightweight MCP security gateway and scanner in Go. Auth, rate limiting, tool-level policy, audit logging and rug-pull protection in one binary with one YAML file.
 - **[Lisa](https://github.com/rohitgollarahalli/lisa)**: a private, offline chatbot that helps you assess your mental health (PHQ-9, GAD-7, WHO-5), with crisis helplines and encrypted local history. A screening aid, not a diagnosis.
-- **[querywise](https://github.com/rohitgollarahalli/querywise)**: an AI-powered terminal database client in Rust that runs fully offline with Ollama.
+- **[querywise](https://github.com/rohitgollarahalli/querywise)**: safe AI access to your databases from one Rust binary. A terminal client and an MCP server with read-only enforcement, limits, masking and an audit log.
 - **[claude-skills](https://github.com/rohitgollarahalli/claude-skills)**: a curated set of Agent Skills for software engineering and product work.
 
 ### 🌱 Open source
 
-- **[cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)**: SARIF relative URIs ([#118](https://github.com/cisco-ai-defense/skill-scanner/pull/118)), symlinked skill discovery ([#128](https://github.com/cisco-ai-defense/skill-scanner/pull/128)), and a dataflow fix that made behavioral scans about 40× faster ([#130](https://github.com/cisco-ai-defense/skill-scanner/pull/130)).
+- **[cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)**: declared the behavioral analyzer's rule ids so its findings can be suppressed ([#330](https://github.com/cisco-ai-defense/skill-scanner/pull/330)), SARIF relative URIs ([#118](https://github.com/cisco-ai-defense/skill-scanner/pull/118)), symlinked skill discovery ([#128](https://github.com/cisco-ai-defense/skill-scanner/pull/128)), and dataflow speedups that made behavioral scans about 40× faster (my [#129](https://github.com/cisco-ai-defense/skill-scanner/pull/129), merged as part of [#130](https://github.com/cisco-ai-defense/skill-scanner/pull/130)).
 - **[stylelint/stylelint #8468](https://github.com/stylelint/stylelint/pull/8468)**: fixed `custom-property-pattern` false negatives for `@property` preludes.
 
 ### 📫 Reach me
